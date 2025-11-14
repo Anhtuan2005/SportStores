@@ -1,0 +1,54 @@
+D:\Th Minh\LTWeb NC\Bai 1\SportsSln\SportsStore\bin\Debug\net6.0\appsettings.Development.json
+D:\Th Minh\LTWeb NC\Bai 1\SportsSln\SportsStore\bin\Debug\net6.0\appsettings.json
+D:\Th Minh\LTWeb NC\Bai 1\SportsSln\SportsStore\bin\Debug\net6.0\global.json
+D:\Th Minh\LTWeb NC\Bai 1\SportsSln\SportsStore\bin\Debug\net6.0\SportsStore.exe
+D:\Th Minh\LTWeb NC\Bai 1\SportsSln\SportsStore\bin\Debug\net6.0\SportsStore.deps.json
+D:\Th Minh\LTWeb NC\Bai 1\SportsSln\SportsStore\bin\Debug\net6.0\SportsStore.runtimeconfig.json
+D:\Th Minh\LTWeb NC\Bai 1\SportsSln\SportsStore\bin\Debug\net6.0\SportsStore.dll
+D:\Th Minh\LTWeb NC\Bai 1\SportsSln\SportsStore\bin\Debug\net6.0\SportsStore.pdb
+D:\Th Minh\LTWeb NC\Bai 1\SportsSln\SportsStore\obj\Debug\net6.0\SportsStore.csproj.AssemblyReference.cache
+D:\Th Minh\LTWeb NC\Bai 1\SportsSln\SportsStore\obj\Debug\net6.0\SportsStore.GeneratedMSBuildEditorConfig.editorconfig
+D:\Th Minh\LTWeb NC\Bai 1\SportsSln\SportsStore\obj\Debug\net6.0\SportsStore.AssemblyInfoInputs.cache
+D:\Th Minh\LTWeb NC\Bai 1\SportsSln\SportsStore\obj\Debug\net6.0\SportsStore.AssemblyInfo.cs
+D:\Th Minh\LTWeb NC\Bai 1\SportsSln\SportsStore\obj\Debug\net6.0\SportsStore.csproj.CoreCompileInputs.cache
+D:\Th Minh\LTWeb NC\Bai 1\SportsSln\SportsStore\obj\Debug\net6.0\SportsStore.MvcApplicationPartsAssemblyInfo.cache
+D:\Th Minh\LTWeb NC\Bai 1\SportsSln\SportsStore\obj\Debug\net6.0\SportsStore.RazorAssemblyInfo.cache
+D:\Th Minh\LTWeb NC\Bai 1\SportsSln\SportsStore\obj\Debug\net6.0\SportsStore.RazorAssemblyInfo.cs
+D:\Th Minh\LTWeb NC\Bai 1\SportsSln\SportsStore\obj\Debug\net6.0\staticwebassets.build.json
+D:\Th Minh\LTWeb NC\Bai 1\SportsSln\SportsStore\obj\Debug\net6.0\staticwebassets.development.json
+D:\Th Minh\LTWeb NC\Bai 1\SportsSln\SportsStore\obj\Debug\net6.0\scopedcss\bundle\SportsStore.styles.css
+D:\Th Minh\LTWeb NC\Bai 1\SportsSln\SportsStore\obj\Debug\net6.0\SportsStore.dll
+D:\Th Minh\LTWeb NC\Bai 1\SportsSln\SportsStore\obj\Debug\net6.0\refint\SportsStore.dll
+D:\Th Minh\LTWeb NC\Bai 1\SportsSln\SportsStore\obj\Debug\net6.0\SportsStore.pdb
+D:\Th Minh\LTWeb NC\Bai 1\SportsSln\SportsStore\obj\Debug\net6.0\SportsStore.genruntimeconfig.cache
+D:\Th Minh\LTWeb NC\Bai 1\SportsSln\SportsStore\obj\Debug\net6.0\ref\SportsStore.dll
+D:\ltwncbuoi1-main\SportsSln\SportsStore\bin\Debug\net6.0\appsettings.Development.json
+D:\ltwncbuoi1-main\SportsSln\SportsStore\bin\Debug\net6.0\appsettings.json
+D:\ltwncbuoi1-main\SportsSln\SportsStore\bin\Debug\net6.0\global.json
+D:\ltwncbuoi1-main\SportsSln\SportsStore\bin\Debug\net6.0\SportsStore.staticwebassets.endpoints.json
+D:\ltwncbuoi1-main\SportsSln\SportsStore\bin\Debug\net6.0\SportsStore.exe
+D:\ltwncbuoi1-main\SportsSln\SportsStore\bin\Debug\net6.0\SportsStore.deps.json
+D:\ltwncbuoi1-main\SportsSln\SportsStore\bin\Debug\net6.0\SportsStore.runtimeconfig.json
+D:\ltwncbuoi1-main\SportsSln\SportsStore\bin\Debug\net6.0\SportsStore.dll
+D:\ltwncbuoi1-main\SportsSln\SportsStore\bin\Debug\net6.0\SportsStore.pdb
+D:\ltwncbuoi1-main\SportsSln\SportsStore\obj\Debug\net6.0\rpswa.dswa.cache.json
+D:\ltwncbuoi1-main\SportsSln\SportsStore\obj\Debug\net6.0\SportsStore.GeneratedMSBuildEditorConfig.editorconfig
+D:\ltwncbuoi1-main\SportsSln\SportsStore\obj\Debug\net6.0\SportsStore.AssemblyInfoInputs.cache
+D:\ltwncbuoi1-main\SportsSln\SportsStore\obj\Debug\net6.0\SportsStore.AssemblyInfo.cs
+D:\ltwncbuoi1-main\SportsSln\SportsStore\obj\Debug\net6.0\SportsStore.csproj.CoreCompileInputs.cache
+D:\ltwncbuoi1-main\SportsSln\SportsStore\obj\Debug\net6.0\SportsStore.MvcApplicationPartsAssemblyInfo.cache
+D:\ltwncbuoi1-main\SportsSln\SportsStore\obj\Debug\net6.0\SportsStore.RazorAssemblyInfo.cache
+D:\ltwncbuoi1-main\SportsSln\SportsStore\obj\Debug\net6.0\SportsStore.RazorAssemblyInfo.cs
+D:\ltwncbuoi1-main\SportsSln\SportsStore\obj\Debug\net6.0\rjimswa.dswa.cache.json
+D:\ltwncbuoi1-main\SportsSln\SportsStore\obj\Debug\net6.0\rjsmrazor.dswa.cache.json
+D:\ltwncbuoi1-main\SportsSln\SportsStore\obj\Debug\net6.0\rjsmcshtml.dswa.cache.json
+D:\ltwncbuoi1-main\SportsSln\SportsStore\obj\Debug\net6.0\scopedcss\bundle\SportsStore.styles.css
+D:\ltwncbuoi1-main\SportsSln\SportsStore\obj\Debug\net6.0\staticwebassets.build.json
+D:\ltwncbuoi1-main\SportsSln\SportsStore\obj\Debug\net6.0\staticwebassets.build.json.cache
+D:\ltwncbuoi1-main\SportsSln\SportsStore\obj\Debug\net6.0\staticwebassets.development.json
+D:\ltwncbuoi1-main\SportsSln\SportsStore\obj\Debug\net6.0\staticwebassets.build.endpoints.json
+D:\ltwncbuoi1-main\SportsSln\SportsStore\obj\Debug\net6.0\SportsStore.dll
+D:\ltwncbuoi1-main\SportsSln\SportsStore\obj\Debug\net6.0\refint\SportsStore.dll
+D:\ltwncbuoi1-main\SportsSln\SportsStore\obj\Debug\net6.0\SportsStore.pdb
+D:\ltwncbuoi1-main\SportsSln\SportsStore\obj\Debug\net6.0\SportsStore.genruntimeconfig.cache
+D:\ltwncbuoi1-main\SportsSln\SportsStore\obj\Debug\net6.0\ref\SportsStore.dll
